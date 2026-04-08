@@ -1,0 +1,38 @@
+Product Name,HSN,Price,Image_File,Key Features,GST
+Xpress A1c Meter (HbA1c),90278090,28029,XpressA1CMETER.png,"When the acidic buffer flows through the matrix, positively charged glycohemoglobin and non-glycohemoglobin bind to the negatively charged groups on the test
+strip.; When the pH is basic, the hemoglobin loses its charge and is released from the ionic binding. At basic pH, boronate binds not only cis-diols but also the glucose of glycohemoglobin holding the glycohemoglobin in the matrix.; The analyzer uses an optical reflectance measurement technique to measure the strip
+and quantify the hemoglobin bound in the matrix under each condition; The ratio of the glycohemoglobin to the total hemoglobin is calculated and reported as % HbA1c units, which reflect the control’s HbA1c level;
+
+Testing Principle: Boronate Affinity Chromatography;
+Testing Parameter: Glycohemoglobin (HbA1c);
+Measuring Range: 4.0% – 14.0%;
+Precision: CV <3% (HbA1c: 4.0% – 6.5%);
+Blood Sample: Finger Prick or Venous Blood ( EDTA Anticoagulant);
+Blood Volume: About 3ul;
+Testing Time: About 5 minutes;
+Data Unit: Set in Advance the Data Unit • NGSP%; IFCC mmol/mol; eAG* mmol/l;
+Voice Prompt: Voice Prompt to Guide the user;
+Data Storage: 1000 Testing Data;
+Data Port: Mini USB data interface can be connected with HIS/LIS; System Thermal Printer;
+Power Required: AAA Battery x 4;
+Analyzer Dimension: 61.6 x 122.9 x 24.5 mm;
+Screen Size: 47 x 32 mm",5%
+Xpress A1c Strips (25 Strips),38220019,6310,XPRESSA1C25STRPS.png,"The Xpress A1c strips are used to quantitatively measure the concentration of HbA1C in whole blood, suitable for the self-monitoring of HbA1C for diabetes patients.;
+
+It helps users to understand their diabetes control status or to monitor their risk of developing diabetes. is used to quantitatively measure the concentration of HbA1C in whole blood, suitable for the self-monitoring of HbA1C for diabetes patients.;
+
+It helps users to understand their diabetes control status or to monitor their risk of developing diabetes.;
+
+Features:
+Sample Type: Whole Blood/EDTA Blood/Capillary Blood;
+Measuring Range: 0 to 25 g/dl;
+Temperature: 0°C-50°C;
+Storage Temperature: Room Temperature;
+Expiry: Long Expiry(min 02 yrs);
+Pack Size: 25 Test/Vial.",5%
+Xpress Gluco + Kit (Glucometer with 10 test strips and 10 lancets),38220019,853,Xpressgluco+kit.png,"Blood glucose is measured by an electrical current that is produced when a blood samples mixes with the reagent (special chemicals) of the test strip; The electrical current changes with the amount of glucose in the blood sample; The XPRESSGLUCO+
+meter measures the strength of the electrical current, calculates your blood glucose level and then displays your result in either milligrams of glucose per deciliter (mg/dL) or millimoles of glucose per liter (mmol/L).",5%
+Xpress Gluco + Strips (Pack of 50 strips),38220019,1968,Xpressgloco50strips.png,"Glucose in the blood samples mixes with a special chemical in the test strip and produces a small electric current.; The amount of current produced changes with the amount of glucose in the blood.; The glucose meter measures the strength of the
+current and displays the results as a blood glucose level.",5%
+Xpress Gluco + Strips (Pack of 100 strips),90189099,1049,Xpressgluco100strips.png,"Glucose in the blood samples mixes with a special chemical in the test strip and produces a small electric current.; The amount of current produced changes with the amount of glucose in the blood.; The glucose meter measures the strength of the
+current and displays the results as a blood glucose level.",5%
